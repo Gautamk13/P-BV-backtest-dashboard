@@ -1,0 +1,12 @@
+# Ignore large raw datasets
+marketcap_daily.csv
+MarketCap_Cleaned.csv
+MarketCap_2010_onwards.csv
+pricetobook_daily.csv
+
+# DO NOT ignore backtest results
+git init
+git branch -M main
+git remote add origin https://github.com/research-16alpha/P-BV-backtest-dashboard.git
+
+
